@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Sistema_Ventas_Vehiculos.props" />
+</Project>
